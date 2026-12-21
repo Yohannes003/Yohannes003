@@ -34,13 +34,18 @@ A question-answering API that uses PostgreSQL and pgvector to find relevant pass
 
 ## Skills & tools
 
+**Programming Languages**
+
+![Python](https://img.shields.io/badge/Python-0B2134?style=for-the-badge&logo=python&logoColor=FFDA55) ![JavaScript](https://img.shields.io/badge/JavaScript-0B2134?style=for-the-badge&logo=javascript&logoColor=F7DF1E) ![TypeScript](https://img.shields.io/badge/TypeScript-0B2134?style=for-the-badge&logo=typescript&logoColor=58A6FF) ![Go](https://img.shields.io/badge/Go-0B2134?style=for-the-badge&logo=go&logoColor=00ADD8) ![C++](https://img.shields.io/badge/C%2B%2B-0B2134?style=for-the-badge&logo=cplusplus&logoColor=65ACFF)<br>
+![C#](https://img.shields.io/badge/C%23-0B2134?style=for-the-badge&logo=dotnet&logoColor=BFAFFF) ![Java](https://img.shields.io/badge/Java-0B2134?style=for-the-badge&logo=openjdk&logoColor=FFA85C) ![PHP](https://img.shields.io/badge/PHP-0B2134?style=for-the-badge&logo=php&logoColor=A3AAFF) ![Bash](https://img.shields.io/badge/Bash-0B2134?style=for-the-badge&logo=gnubash&logoColor=55EFE5) ![SQL](https://img.shields.io/badge/SQL-0B2134?style=for-the-badge&logo=postgresql&logoColor=73B4FF) ![Dart](https://img.shields.io/badge/Dart-0B2134?style=for-the-badge&logo=dart&logoColor=54C5F8)
+
 **Backend**
 
-![Python](https://img.shields.io/badge/Python-0B2134?style=for-the-badge&logo=python&logoColor=FFDA55) ![FastAPI](https://img.shields.io/badge/FastAPI-0B2134?style=for-the-badge&logo=fastapi&logoColor=35DCC1) ![Django](https://img.shields.io/badge/Django-0B2134?style=for-the-badge&logo=django&logoColor=50DB95) ![Node.js](https://img.shields.io/badge/Node.js-0B2134?style=for-the-badge&logo=nodedotjs&logoColor=80D76C)
+![FastAPI](https://img.shields.io/badge/FastAPI-0B2134?style=for-the-badge&logo=fastapi&logoColor=35DCC1) ![Django](https://img.shields.io/badge/Django-0B2134?style=for-the-badge&logo=django&logoColor=50DB95) ![Node.js](https://img.shields.io/badge/Node.js-0B2134?style=for-the-badge&logo=nodedotjs&logoColor=80D76C)
 
 **Web & mobile**
 
-![TypeScript](https://img.shields.io/badge/TypeScript-0B2134?style=for-the-badge&logo=typescript&logoColor=58A6FF) ![React](https://img.shields.io/badge/React-0B2134?style=for-the-badge&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-0B2134?style=for-the-badge&logo=nextdotjs&logoColor=ffffff) ![Flutter](https://img.shields.io/badge/Flutter-0B2134?style=for-the-badge&logo=flutter&logoColor=54C5F8)
+![React](https://img.shields.io/badge/React-0B2134?style=for-the-badge&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-0B2134?style=for-the-badge&logo=nextdotjs&logoColor=ffffff) ![Flutter](https://img.shields.io/badge/Flutter-0B2134?style=for-the-badge&logo=flutter&logoColor=54C5F8)
 
 **Data systems**
 
@@ -50,7 +55,11 @@ A question-answering API that uses PostgreSQL and pgvector to find relevant pass
 
 ![PyTorch](https://img.shields.io/badge/PyTorch-0B2134?style=for-the-badge&logo=pytorch&logoColor=FF6845) ![Hugging Face](https://img.shields.io/badge/Hugging_Face-0B2134?style=for-the-badge&logo=huggingface&logoColor=FFD21E) ![LangChain](https://img.shields.io/badge/LangChain-0B2134?style=for-the-badge&logo=langchain&logoColor=63EBD4)
 
-**Automation & infrastructure**
+**Web Automation & Scraping**
+
+![Playwright](https://img.shields.io/badge/Playwright-0B2134?style=for-the-badge&logo=googlechrome&logoColor=63EBD4) ![Selenium](https://img.shields.io/badge/Selenium-0B2134?style=for-the-badge&logo=selenium&logoColor=80D76C) ![Beautiful Soup](https://img.shields.io/badge/Beautiful_Soup-0B2134?style=for-the-badge&logo=python&logoColor=FFDA55) ![Web Crawling](https://img.shields.io/badge/Web_Crawling-0B2134?style=for-the-badge&logo=scrapy&logoColor=58A6FF)
+
+**DevOps & infrastructure**
 
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-0B2134?style=for-the-badge&logo=githubactions&logoColor=579AFF) ![Docker](https://img.shields.io/badge/Docker-0B2134?style=for-the-badge&logo=docker&logoColor=39B6FF) ![Linux](https://img.shields.io/badge/Linux-0B2134?style=for-the-badge&logo=linux&logoColor=FFD44D) ![Git](https://img.shields.io/badge/Git-0B2134?style=for-the-badge&logo=git&logoColor=FF7048)
 
