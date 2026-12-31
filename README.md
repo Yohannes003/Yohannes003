@@ -6,11 +6,9 @@
 
 ## About
 
-I’m Yohannes, a full-stack and applied AI engineer. I design and ship **whole products**: the server, the web app, the phone app, and the AI inside.
+I’m a senior full-stack and applied AI engineer. I take products from first idea to working release, across **backend systems, web and mobile apps, data, and AI**.
 
-I care most about what happens when things go slightly wrong: the GPS reports a false position, the phone loses its signal, or the singer comes in half a beat late.
-
-> **Currently building** · Tools that help educators see whether a learner can solve a new problem independently after getting help, and whether the skill sticks a few days later.
+I like clear design, reliable software and simple answers to hard problems. I work well on my own or with a team, and I’m open to remote roles.
 
 ## Featured products
 
