@@ -1,18 +1,20 @@
-![Yohannes Getu — Senior Full-Stack and Applied AI Engineer. Open to remote roles.](art/skyline.svg)
+![Yohannes Getu — Senior Full-Stack and Applied AI Engineer. Open to remote roles.](art/banner.svg)
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/yohannes-getu-130720238/"><strong>LinkedIn ↗</strong></a>　 · 　<a href="mailto:yohannes.g003@gmail.com"><strong>Email me ↗</strong></a>　 · 　<a href="https://yohannes-getu.vercel.app"><strong>Portfolio ↗</strong></a>　 · 　<a href="#five-things-i-built"><strong>See the work ↓</strong></a>
+  <a href="https://www.linkedin.com/in/yohannes-getu-130720238/"><strong>LinkedIn ↗</strong></a>　 · 　<a href="mailto:yohannes.g003@gmail.com"><strong>Email me ↗</strong></a>　 · 　<a href="https://yohannes-getu.vercel.app"><strong>Portfolio ↗</strong></a>　 · 　<a href="#featured-products"><strong>See the work ↓</strong></a>
 </p>
 
-## Hey, I’m Yohannes 👋
+## About
 
-I design and ship **whole products**: the server, the web app, the phone app, and the AI inside. My favorite problems start when things go slightly wrong. The GPS lies. The phone loses its signal. The singer comes in half a beat late.
+I’m Yohannes, a full-stack and applied AI engineer. I design and ship **whole products**: the server, the web app, the phone app, and the AI inside.
+
+I care most about what happens when things go slightly wrong: the GPS reports a false position, the phone loses its signal, or the singer comes in half a beat late.
 
 > **Currently building** · Tools that help educators see whether a learner can solve a new problem independently after getting help, and whether the skill sticks a few days later.
 
-## Five things I built
+## Featured products
 
-These are private products, so the code is closed. The screens are real and the personal and business data in them is made up. **Want a demo? Use the email link above.**
+The code for these products is private. The screens are real, and the personal and business data in them is sample data. **Demos are available on request by email.**
 
 <img src="art/fieldproof.webp" width="100%" alt="Fieldproof: field sales software that proves the visit really happened. Dashboard with visits per day and one verified check-in.">
 
@@ -46,7 +48,7 @@ These are private products, so the code is closed. The screens are real and the 
 
 ## Open code
 
-Public repositories you can read, run and pick apart.
+Public repositories, with links to the parts worth reading.
 
 [![Real-Time Analytics Pipeline](art/events.svg)](https://github.com/Yohannes003/real-time-analytics-pipeline)
 
@@ -68,37 +70,18 @@ A question-answering API that uses PostgreSQL and pgvector to find relevant pass
 
 ## Skills & tools
 
-**Programming Languages**
-
-![Python](https://img.shields.io/badge/Python-0B2134?style=for-the-badge&logo=python&logoColor=FFDA55) ![JavaScript](https://img.shields.io/badge/JavaScript-0B2134?style=for-the-badge&logo=javascript&logoColor=F7DF1E) ![TypeScript](https://img.shields.io/badge/TypeScript-0B2134?style=for-the-badge&logo=typescript&logoColor=58A6FF) ![Go](https://img.shields.io/badge/Go-0B2134?style=for-the-badge&logo=go&logoColor=00ADD8) ![C++](https://img.shields.io/badge/C%2B%2B-0B2134?style=for-the-badge&logo=cplusplus&logoColor=65ACFF)<br>
-![C#](https://img.shields.io/badge/C%23-0B2134?style=for-the-badge&logo=dotnet&logoColor=BFAFFF) ![Java](https://img.shields.io/badge/Java-0B2134?style=for-the-badge&logo=openjdk&logoColor=FFA85C) ![PHP](https://img.shields.io/badge/PHP-0B2134?style=for-the-badge&logo=php&logoColor=A3AAFF) ![Bash](https://img.shields.io/badge/Bash-0B2134?style=for-the-badge&logo=gnubash&logoColor=55EFE5) ![SQL](https://img.shields.io/badge/SQL-0B2134?style=for-the-badge&logo=postgresql&logoColor=73B4FF) ![Dart](https://img.shields.io/badge/Dart-0B2134?style=for-the-badge&logo=dart&logoColor=54C5F8) ![Swift](https://img.shields.io/badge/Swift-0B2134?style=for-the-badge&logo=swift&logoColor=FF8A5C) ![Kotlin](https://img.shields.io/badge/Kotlin-0B2134?style=for-the-badge&logo=kotlin&logoColor=B79BFF)
-
-**Backend**
-
-![FastAPI](https://img.shields.io/badge/FastAPI-0B2134?style=for-the-badge&logo=fastapi&logoColor=35DCC1) ![Django](https://img.shields.io/badge/Django-0B2134?style=for-the-badge&logo=django&logoColor=50DB95) ![Node.js](https://img.shields.io/badge/Node.js-0B2134?style=for-the-badge&logo=nodedotjs&logoColor=80D76C)
-
-**Web & mobile**
-
-![React](https://img.shields.io/badge/React-0B2134?style=for-the-badge&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-0B2134?style=for-the-badge&logo=nextdotjs&logoColor=ffffff) ![Flutter](https://img.shields.io/badge/Flutter-0B2134?style=for-the-badge&logo=flutter&logoColor=54C5F8) ![Electron](https://img.shields.io/badge/Electron-0B2134?style=for-the-badge&logo=electron&logoColor=9FEAF9)
-
-**Data systems**
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0B2134?style=for-the-badge&logo=postgresql&logoColor=73B4FF) ![Timescale](https://img.shields.io/badge/Timescale-0B2134?style=for-the-badge&logo=timescale&logoColor=FFDA55) ![Redis](https://img.shields.io/badge/Redis-0B2134?style=for-the-badge&logo=redis&logoColor=FF5454) ![Kafka](https://img.shields.io/badge/Kafka-0B2134?style=for-the-badge&logo=apachekafka&logoColor=ffffff)
-
-**Applied AI**
-
-![PyTorch](https://img.shields.io/badge/PyTorch-0B2134?style=for-the-badge&logo=pytorch&logoColor=FF6845) ![Hugging Face](https://img.shields.io/badge/Hugging_Face-0B2134?style=for-the-badge&logo=huggingface&logoColor=FFD21E) ![LangChain](https://img.shields.io/badge/LangChain-0B2134?style=for-the-badge&logo=langchain&logoColor=63EBD4)
-
-**Web Automation & Scraping**
-
-![Playwright](https://img.shields.io/badge/Playwright-0B2134?style=for-the-badge&logo=googlechrome&logoColor=63EBD4) ![Selenium](https://img.shields.io/badge/Selenium-0B2134?style=for-the-badge&logo=selenium&logoColor=80D76C) ![Beautiful Soup](https://img.shields.io/badge/Beautiful_Soup-0B2134?style=for-the-badge&logo=python&logoColor=FFDA55) ![Web Crawling](https://img.shields.io/badge/Web_Crawling-0B2134?style=for-the-badge&logo=scrapy&logoColor=58A6FF)
-
-**DevOps & infrastructure**
-
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-0B2134?style=for-the-badge&logo=githubactions&logoColor=579AFF) ![Docker](https://img.shields.io/badge/Docker-0B2134?style=for-the-badge&logo=docker&logoColor=39B6FF) ![Linux](https://img.shields.io/badge/Linux-0B2134?style=for-the-badge&logo=linux&logoColor=FFD44D) ![Git](https://img.shields.io/badge/Git-0B2134?style=for-the-badge&logo=git&logoColor=FF7048)
+| | |
+|:--|:--|
+| **Languages** | ![Python](https://img.shields.io/badge/Python-15181D?style=flat-square&logo=python&logoColor=FFDA55) ![JavaScript](https://img.shields.io/badge/JavaScript-15181D?style=flat-square&logo=javascript&logoColor=F7DF1E) ![TypeScript](https://img.shields.io/badge/TypeScript-15181D?style=flat-square&logo=typescript&logoColor=58A6FF) ![Go](https://img.shields.io/badge/Go-15181D?style=flat-square&logo=go&logoColor=00ADD8) ![C++](https://img.shields.io/badge/C%2B%2B-15181D?style=flat-square&logo=cplusplus&logoColor=65ACFF) ![C#](https://img.shields.io/badge/C%23-15181D?style=flat-square&logo=dotnet&logoColor=BFAFFF) ![Java](https://img.shields.io/badge/Java-15181D?style=flat-square&logo=openjdk&logoColor=FFA85C) ![PHP](https://img.shields.io/badge/PHP-15181D?style=flat-square&logo=php&logoColor=A3AAFF) ![Bash](https://img.shields.io/badge/Bash-15181D?style=flat-square&logo=gnubash&logoColor=55EFE5) ![SQL](https://img.shields.io/badge/SQL-15181D?style=flat-square&logo=postgresql&logoColor=73B4FF) ![Dart](https://img.shields.io/badge/Dart-15181D?style=flat-square&logo=dart&logoColor=54C5F8) ![Swift](https://img.shields.io/badge/Swift-15181D?style=flat-square&logo=swift&logoColor=FF8A5C) ![Kotlin](https://img.shields.io/badge/Kotlin-15181D?style=flat-square&logo=kotlin&logoColor=B79BFF) |
+| **Backend** | ![FastAPI](https://img.shields.io/badge/FastAPI-15181D?style=flat-square&logo=fastapi&logoColor=35DCC1) ![Django](https://img.shields.io/badge/Django-15181D?style=flat-square&logo=django&logoColor=50DB95) ![Node.js](https://img.shields.io/badge/Node.js-15181D?style=flat-square&logo=nodedotjs&logoColor=80D76C) |
+| **Web & mobile** | ![React](https://img.shields.io/badge/React-15181D?style=flat-square&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-15181D?style=flat-square&logo=nextdotjs&logoColor=ffffff) ![Flutter](https://img.shields.io/badge/Flutter-15181D?style=flat-square&logo=flutter&logoColor=54C5F8) ![Electron](https://img.shields.io/badge/Electron-15181D?style=flat-square&logo=electron&logoColor=9FEAF9) |
+| **Data** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-15181D?style=flat-square&logo=postgresql&logoColor=73B4FF) ![Timescale](https://img.shields.io/badge/Timescale-15181D?style=flat-square&logo=timescale&logoColor=FFDA55) ![Redis](https://img.shields.io/badge/Redis-15181D?style=flat-square&logo=redis&logoColor=FF5454) ![Kafka](https://img.shields.io/badge/Kafka-15181D?style=flat-square&logo=apachekafka&logoColor=ffffff) |
+| **Applied AI** | ![PyTorch](https://img.shields.io/badge/PyTorch-15181D?style=flat-square&logo=pytorch&logoColor=FF6845) ![Hugging Face](https://img.shields.io/badge/Hugging_Face-15181D?style=flat-square&logo=huggingface&logoColor=FFD21E) ![LangChain](https://img.shields.io/badge/LangChain-15181D?style=flat-square&logo=langchain&logoColor=63EBD4) |
+| **Automation** | ![Playwright](https://img.shields.io/badge/Playwright-15181D?style=flat-square&logo=googlechrome&logoColor=63EBD4) ![Selenium](https://img.shields.io/badge/Selenium-15181D?style=flat-square&logo=selenium&logoColor=80D76C) ![Beautiful Soup](https://img.shields.io/badge/Beautiful_Soup-15181D?style=flat-square&logo=python&logoColor=FFDA55) ![Web Crawling](https://img.shields.io/badge/Web_Crawling-15181D?style=flat-square&logo=scrapy&logoColor=58A6FF) |
+| **Infrastructure** | ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-15181D?style=flat-square&logo=githubactions&logoColor=579AFF) ![Docker](https://img.shields.io/badge/Docker-15181D?style=flat-square&logo=docker&logoColor=39B6FF) ![Linux](https://img.shields.io/badge/Linux-15181D?style=flat-square&logo=linux&logoColor=FFD44D) ![Git](https://img.shields.io/badge/Git-15181D?style=flat-square&logo=git&logoColor=FF7048) |
 
 ---
 
-♟️ **Away from the keyboard** · Practicing chess tactics and learning French. If you have a favorite chess puzzle, [send it my way](mailto:yohannes.g003@gmail.com).
+**Away from the keyboard** · Practicing chess tactics and learning French. If you have a favorite chess puzzle, [send it my way](mailto:yohannes.g003@gmail.com).
 
 <sub>OSINT card: contains modified Copernicus Sentinel data 2019; <a href="https://commons.wikimedia.org/wiki/File:Olsztyn_castle_aerial_view_shadow_of_the_tower.jpg">castle photo</a> by Qbotcenko, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, cropped; maps by OpenStreetMap contributors, OpenFreeMap, OpenMapTiles, Esri, Maxar, Earthstar Geographics. The song in the Zema card is my own demo.</sub>
